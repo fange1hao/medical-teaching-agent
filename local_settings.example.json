@@ -1,0 +1,40 @@
+{
+  "speech": {
+    "api_base": "https://api.siliconflow.cn/v1/audio/transcriptions",
+    "api_key": "",
+    "model": "FunAudioLLM/SenseVoiceSmall"
+  },
+  "chat": {
+    "api_base": "https://api.siliconflow.cn/v1/chat/completions",
+    "api_key": "",
+    "model": "deepseek-ai/DeepSeek-V3.2"
+  },
+  "knowledge_base": {
+    "enabled": true,
+    "sources": [
+      "C:\\path\\to\\course_standard.docx",
+      "C:\\path\\to\\textbook.pdf",
+      "C:\\path\\to\\courseware_folder"
+    ],
+    "max_reference_chars": 4200
+  },
+  "assets": {
+    "root_dir": "C:\\path\\to\\case_assets",
+    "hypertension_question_1": "C:\\path\\to\\案例1 问题一.mp4",
+    "hypertension_question_2": "C:\\path\\to\\案例1 问题二.mp4",
+    "hypertension_question_3": "C:\\path\\to\\案例1 问题三.mp4",
+    "hypertension_question_4": "C:\\path\\to\\案例1 问题四.mp4",
+    "hypertension_question_5": "C:\\path\\to\\案例1 问题五.mp4",
+    "hypertension_question_6": "C:\\path\\to\\案例1 问题六.mp4",
+    "hypertension_question_7": "C:\\path\\to\\案例1 问题七.mp4",
+    "patient_idle": "C:\\path\\to\\待机状态.mp4",
+    "coronary_idle": "C:\\path\\to\\案例2 待机状态.mp4",
+    "coronary_question_1": "C:\\path\\to\\案例2 问题一.mp4",
+    "coronary_question_2": "C:\\path\\to\\案例2 问题二.mp4",
+    "coronary_question_3": "C:\\path\\to\\案例2 问题三.mp4",
+    "coronary_question_4": "C:\\path\\to\\案例2 问题四.mp4",
+    "coronary_question_5": "C:\\path\\to\\案例2 问题五.mp4",
+    "coronary_question_6": "C:\\path\\to\\案例2 问题六.mp4",
+    "coronary_question_7": "C:\\path\\to\\案例2 问题七.mp4"
+  }
+}
